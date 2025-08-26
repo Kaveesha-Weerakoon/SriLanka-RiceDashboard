@@ -1,0 +1,240 @@
+[
+    {
+        "season": "maha",
+        "year": 1990,
+        "rice_area": 5456.4012,
+        "rice_percent": 0.08316417009602195,
+        "image": "outputs/maha_1990.png"
+    },
+    {
+        "season": "maha",
+        "year": 1991,
+        "rice_area": 5511.7053,
+        "rice_percent": 0.08400709190672154,
+        "image": "outputs/maha_1991.png"
+    },
+    {
+        "season": "maha",
+        "year": 1992,
+        "rice_area": 5496.5268,
+        "rice_percent": 0.08377574759945129,
+        "image": "outputs/maha_1992.png"
+    },
+    {
+        "season": "maha",
+        "year": 1993,
+        "rice_area": 5579.0406,
+        "rice_percent": 0.08503338820301784,
+        "image": "outputs/maha_1993.png"
+    },
+    {
+        "season": "maha",
+        "year": 1994,
+        "rice_area": 5583.5541,
+        "rice_percent": 0.08510218106995886,
+        "image": "outputs/maha_1994.png"
+    },
+    {
+        "season": "maha",
+        "year": 1995,
+        "rice_area": 5414.267699999999,
+        "rice_percent": 0.08252198902606309,
+        "image": "outputs/maha_1995.png"
+    },
+    {
+        "season": "maha",
+        "year": 1996,
+        "rice_area": 5469.0219,
+        "rice_percent": 0.08335652949245541,
+        "image": "outputs/maha_1996.png"
+    },
+    {
+        "season": "maha",
+        "year": 1997,
+        "rice_area": 5429.34,
+        "rice_percent": 0.0827517146776406,
+        "image": "outputs/maha_1997.png"
+    },
+    {
+        "season": "maha",
+        "year": 1998,
+        "rice_area": 5361.1812,
+        "rice_percent": 0.0817128669410151,
+        "image": "outputs/maha_1998.png"
+    },
+    {
+        "season": "maha",
+        "year": 1999,
+        "rice_area": 5487.7626,
+        "rice_percent": 0.08364216735253772,
+        "image": "outputs/maha_1999.png"
+    },
+    {
+        "season": "maha",
+        "year": 2000,
+        "rice_area": 5410.7568,
+        "rice_percent": 0.08246847736625515,
+        "image": "outputs/maha_2000.png"
+    },
+    {
+        "season": "maha",
+        "year": 2001,
+        "rice_area": 5491.5984,
+        "rice_percent": 0.08370063100137173,
+        "image": "outputs/maha_2001.png"
+    },
+    {
+        "season": "maha",
+        "year": 2002,
+        "rice_area": 5399.3376,
+        "rice_percent": 0.08229443072702332,
+        "image": "outputs/maha_2002.png"
+    },
+    {
+        "season": "maha",
+        "year": 2003,
+        "rice_area": 5464.1529,
+        "rice_percent": 0.0832823182441701,
+        "image": "outputs/maha_2003.png"
+    },
+    {
+        "season": "maha",
+        "year": 2004,
+        "rice_area": 5695.704,
+        "rice_percent": 0.08681152263374485,
+        "image": "outputs/maha_2004.png"
+    },
+    {
+        "season": "maha",
+        "year": 2005,
+        "rice_area": 7675.8984,
+        "rice_percent": 0.1169928120713306,
+        "image": "outputs/maha_2005.png"
+    },
+    {
+        "season": "maha",
+        "year": 2006,
+        "rice_area": 7362.045,
+        "rice_percent": 0.11220919067215364,
+        "image": "outputs/maha_2006.png"
+    },
+    {
+        "season": "maha",
+        "year": 2007,
+        "rice_area": 13022.7381,
+        "rice_percent": 0.19848709190672154,
+        "image": "outputs/maha_2007.png"
+    },
+    {
+        "season": "maha",
+        "year": 2008,
+        "rice_area": 8840.8431,
+        "rice_percent": 0.1347484087791495,
+        "image": "outputs/maha_2008.png"
+    },
+    {
+        "season": "maha",
+        "year": 2009,
+        "rice_area": 9376.769699999999,
+        "rice_percent": 0.14291677640603564,
+        "image": "outputs/maha_2009.png"
+    },
+    {
+        "season": "maha",
+        "year": 2010,
+        "rice_area": 11426.8149,
+        "rice_percent": 0.17416270233196157,
+        "image": "outputs/maha_2010.png"
+    },
+    {
+        "season": "maha",
+        "year": 2011,
+        "rice_area": 8261.8848,
+        "rice_percent": 0.12592417009602194,
+        "image": "outputs/maha_2011.png"
+    },
+    {
+        "season": "maha",
+        "year": 2012,
+        "rice_area": 8338.8357,
+        "rice_percent": 0.12709702331961592,
+        "image": "outputs/maha_2012.png"
+    },
+    {
+        "season": "maha",
+        "year": 2013,
+        "rice_area": 7375.9257,
+        "rice_percent": 0.11242075445816187,
+        "image": "outputs/maha_2013.png"
+    },
+    {
+        "season": "maha",
+        "year": 2014,
+        "rice_area": 6998.0337,
+        "rice_percent": 0.10666108367626886,
+        "image": "outputs/maha_2014.png"
+    },
+    {
+        "season": "maha",
+        "year": 2015,
+        "rice_area": 6951.6377999999995,
+        "rice_percent": 0.10595393689986282,
+        "image": "outputs/maha_2015.png"
+    },
+    {
+        "season": "maha",
+        "year": 2016,
+        "rice_area": 6847.0217999999995,
+        "rice_percent": 0.10435942386831275,
+        "image": "outputs/maha_2016.png"
+    },
+    {
+        "season": "maha",
+        "year": 2017,
+        "rice_area": 7051.3407,
+        "rice_percent": 0.10747356652949246,
+        "image": "outputs/maha_2017.png"
+    },
+    {
+        "season": "maha",
+        "year": 2018,
+        "rice_area": 7047.5175,
+        "rice_percent": 0.10741529492455418,
+        "image": "outputs/maha_2018.png"
+    },
+    {
+        "season": "maha",
+        "year": 2019,
+        "rice_area": 7519.7483999999995,
+        "rice_percent": 0.11461283950617283,
+        "image": "outputs/maha_2019.png"
+    },
+    {
+        "season": "maha",
+        "year": 2020,
+        "rice_area": 7813.5948,
+        "rice_percent": 0.11909152263374485,
+        "image": "outputs/maha_2020.png"
+    },
+    {
+        "season": "maha",
+        "year": 2021,
+        "rice_area": 7735.1858999999995,
+        "rice_percent": 0.11789644718792866,
+        "image": "outputs/maha_2021.png"
+    },
+    {
+        "season": "maha",
+        "year": 2022,
+        "rice_area": 7765.0911,
+        "rice_percent": 0.11835224965706446,
+        "image": "outputs/maha_2022.png"
+    },
+    {
+        "season": "maha",
+        "year": 2023,
+        "rice_area": 7752.4929,
+        "rice_percent": 0.11816023319615912,
+        "image": "outputs/maha_2023.png"
+    }
+]

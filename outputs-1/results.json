@@ -1,0 +1,554 @@
+[
+    {
+        "season": "yala",
+        "year": 1990,
+        "rice_area": 3043.2249,
+        "goverment_rice_area_data": 3174.76167,
+        "rice_percent": 0.04638355281207133,
+        "image": "outputs/yala_1990.png"
+    },
+    {
+        "season": "yala",
+        "year": 1991,
+        "rice_area": 3022.8066,
+        "goverment_rice_area_data": 3120.12906,
+        "rice_percent": 0.04607234567901235,
+        "image": "outputs/yala_1991.png"
+    },
+    {
+        "season": "yala",
+        "year": 1992,
+        "rice_area": 3110.0364,
+        "goverment_rice_area_data": 2490.84233,
+        "rice_percent": 0.04740186556927298,
+        "image": "outputs/yala_1992.png"
+    },
+    {
+        "season": "yala",
+        "year": 1993,
+        "rice_area": 3153.1599,
+        "goverment_rice_area_data": 2851.01287,
+        "rice_percent": 0.048059135802469136,
+        "image": "outputs/yala_1993.png"
+    },
+    {
+        "season": "yala",
+        "year": 1994,
+        "rice_area": 3020.7888,
+        "goverment_rice_area_data": 3421.62013,
+        "rice_percent": 0.04604159122085048,
+        "image": "outputs/yala_1994.png"
+    },
+    {
+        "season": "yala",
+        "year": 1995,
+        "rice_area": 3022.4889,
+        "goverment_rice_area_data": 3443.87786,
+        "rice_percent": 0.046067503429355276,
+        "image": "outputs/yala_1995.png"
+    },
+    {
+        "season": "yala",
+        "year": 1996,
+        "rice_area": 2996.1027,
+        "goverment_rice_area_data": 2422.04571,
+        "rice_percent": 0.04566533607681756,
+        "image": "outputs/yala_1996.png"
+    },
+    {
+        "season": "yala",
+        "year": 1997,
+        "rice_area": 2980.2789,
+        "goverment_rice_area_data": 2519.17035,
+        "rice_percent": 0.04542415637860082,
+        "image": "outputs/yala_1997.png"
+    },
+    {
+        "season": "yala",
+        "year": 1998,
+        "rice_area": 2948.391,
+        "goverment_rice_area_data": 2701.27905,
+        "rice_percent": 0.04493813443072702,
+        "image": "outputs/yala_1998.png"
+    },
+    {
+        "season": "yala",
+        "year": 1999,
+        "rice_area": 3089.232,
+        "goverment_rice_area_data": 3393.29211,
+        "rice_percent": 0.04708477366255144,
+        "image": "outputs/yala_1999.png"
+    },
+    {
+        "season": "yala",
+        "year": 2000,
+        "rice_area": 3289.1607,
+        "goverment_rice_area_data": 3172.73824,
+        "rice_percent": 0.05013200274348422,
+        "image": "outputs/yala_2000.png"
+    },
+    {
+        "season": "yala",
+        "year": 2001,
+        "rice_area": 3487.851,
+        "goverment_rice_area_data": 3067.51988,
+        "rice_percent": 0.05316035665294925,
+        "image": "outputs/yala_2001.png"
+    },
+    {
+        "season": "yala",
+        "year": 2002,
+        "rice_area": 3304.566,
+        "goverment_rice_area_data": 3314.37834,
+        "rice_percent": 0.05036680384087791,
+        "image": "outputs/yala_2002.png"
+    },
+    {
+        "season": "yala",
+        "year": 2003,
+        "rice_area": 3352.6179,
+        "goverment_rice_area_data": 3658.36144,
+        "rice_percent": 0.051099190672153634,
+        "image": "outputs/yala_2003.png"
+    },
+    {
+        "season": "yala",
+        "year": 2004,
+        "rice_area": 3355.9686,
+        "goverment_rice_area_data": 2543.45151,
+        "rice_percent": 0.051150260631001365,
+        "image": "outputs/yala_2004.png"
+    },
+    {
+        "season": "yala",
+        "year": 2005,
+        "rice_area": 3251.4237,
+        "goverment_rice_area_data": 3508.62762,
+        "rice_percent": 0.049556831275720165,
+        "image": "outputs/yala_2005.png"
+    },
+    {
+        "season": "yala",
+        "year": 2006,
+        "rice_area": 3432.0591,
+        "goverment_rice_area_data": 3166.66795,
+        "rice_percent": 0.05231,
+        "image": "outputs/yala_2006.png"
+    },
+    {
+        "season": "yala",
+        "year": 2007,
+        "rice_area": 3611.5704,
+        "goverment_rice_area_data": 2875.29403,
+        "rice_percent": 0.05504603566529492,
+        "image": "outputs/yala_2007.png"
+    },
+    {
+        "season": "yala",
+        "year": 2008,
+        "rice_area": 3737.4903,
+        "goverment_rice_area_data": 4680.19359,
+        "rice_percent": 0.05696525377229081,
+        "image": "outputs/yala_2008.png"
+    },
+    {
+        "season": "yala",
+        "year": 2009,
+        "rice_area": 4089.2472,
+        "goverment_rice_area_data": 3413.52641,
+        "rice_percent": 0.06232658436213991,
+        "image": "outputs/yala_2009.png"
+    },
+    {
+        "season": "yala",
+        "year": 2010,
+        "rice_area": 4491.1206,
+        "goverment_rice_area_data": 4182.42981,
+        "rice_percent": 0.06845176954732511,
+        "image": "outputs/yala_2010.png"
+    },
+    {
+        "season": "yala",
+        "year": 2011,
+        "rice_area": 4189.4775,
+        "goverment_rice_area_data": 4910.86461,
+        "rice_percent": 0.06385425240054869,
+        "image": "outputs/yala_2011.png"
+    },
+    {
+        "season": "yala",
+        "year": 2012,
+        "rice_area": 4127.9508,
+        "goverment_rice_area_data": 3348.77665,
+        "rice_percent": 0.06291648834019203,
+        "image": "outputs/yala_2012.png"
+    },
+    {
+        "season": "yala",
+        "year": 2013,
+        "rice_area": 4249.3518,
+        "goverment_rice_area_data": 4471.7803,
+        "rice_percent": 0.06476683127572015,
+        "image": "outputs/yala_2013.png"
+    },
+    {
+        "season": "yala",
+        "year": 2014,
+        "rice_area": 4029.3549,
+        "goverment_rice_area_data": 3067.51988,
+        "rice_percent": 0.06141373113854595,
+        "image": "outputs/yala_2014.png"
+    },
+    {
+        "season": "yala",
+        "year": 2015,
+        "rice_area": 3795.8148,
+        "goverment_rice_area_data": 4783.38852,
+        "rice_percent": 0.057854211248285325,
+        "image": "outputs/yala_2015.png"
+    },
+    {
+        "season": "yala",
+        "year": 2016,
+        "rice_area": 3644.3367,
+        "goverment_rice_area_data": 3826.30613,
+        "rice_percent": 0.055545445816186555,
+        "image": "outputs/yala_2016.png"
+    },
+    {
+        "season": "yala",
+        "year": 2017,
+        "rice_area": 3757.3551,
+        "goverment_rice_area_data": 2428.116,
+        "rice_percent": 0.05726802469135802,
+        "image": "outputs/yala_2017.png"
+    },
+    {
+        "season": "yala",
+        "year": 2018,
+        "rice_area": 3707.6562,
+        "goverment_rice_area_data": 3684.66603,
+        "rice_percent": 0.05651053497942387,
+        "image": "outputs/yala_2018.png"
+    },
+    {
+        "season": "yala",
+        "year": 2019,
+        "rice_area": 3942.7524,
+        "goverment_rice_area_data": 3575.40081,
+        "rice_percent": 0.060093772290809325,
+        "image": "outputs/yala_2019.png"
+    },
+    {
+        "season": "yala",
+        "year": 2020,
+        "rice_area": 4413.5586,
+        "goverment_rice_area_data": 4534.50663,
+        "rice_percent": 0.06726960219478738,
+        "image": "outputs/yala_2020.png"
+    },
+    {
+        "season": "yala",
+        "year": 2021,
+        "rice_area": 4448.2635,
+        "goverment_rice_area_data": 4991.80181,
+        "rice_percent": 0.0677985596707819,
+        "image": "outputs/yala_2021.png"
+    },
+    {
+        "season": "yala",
+        "year": 2022,
+        "rice_area": 4627.7289,
+        "goverment_rice_area_data": 4809.69311,
+        "rice_percent": 0.07053389574759945,
+        "image": "outputs/yala_2022.png"
+    },
+    {
+        "season": "yala",
+        "year": 2023,
+        "rice_area": 4632.6879,
+        "goverment_rice_area_data": 4983.70809,
+        "rice_percent": 0.07060947873799725,
+        "image": "outputs/yala_2023.png"
+    },
+    {
+        "season": "yala",
+        "year": 2024,
+        "rice_area": null,
+        "goverment_rice_area_data": 4803.62282,
+        "rice_percent": null,
+        "image": null
+    },
+    {
+        "season": "maha",
+        "year": 1990,
+        "rice_area": 5456.4012,
+        "rice_percent": 0.08316417009602195,
+        "goverment_rice_area_data": 4916.9349,
+        "image": "outputs/maha_1990.png"
+    },
+    {
+        "season": "maha",
+        "year": 1991,
+        "rice_area": 5511.7053,
+        "rice_percent": 0.08400709190672154,
+        "goverment_rice_area_data": 5356.01921,
+        "image": "outputs/maha_1991.png"
+    },
+    {
+        "season": "maha",
+        "year": 1992,
+        "rice_area": 5496.5268,
+        "rice_percent": 0.08377574759945129,
+        "goverment_rice_area_data": 5418.74554,
+        "image": "outputs/maha_1992.png"
+    },
+    {
+        "season": "maha",
+        "year": 1993,
+        "rice_area": 5579.0406,
+        "rice_percent": 0.08503338820301784,
+        "goverment_rice_area_data": 5708.09603,
+        "image": "outputs/maha_1993.png"
+    },
+    {
+        "season": "maha",
+        "year": 1994,
+        "rice_area": 5583.5541,
+        "rice_percent": 0.08510218106995886,
+        "goverment_rice_area_data": 5578.59651,
+        "image": "outputs/maha_1994.png"
+    },
+    {
+        "season": "maha",
+        "year": 1995,
+        "rice_area": 5414.2677,
+        "rice_percent": 0.08252198902606309,
+        "goverment_rice_area_data": 4621.51412,
+        "image": "outputs/maha_1995.png"
+    },
+    {
+        "season": "maha",
+        "year": 1996,
+        "rice_area": 5469.0219,
+        "rice_percent": 0.08335652949245541,
+        "goverment_rice_area_data": 4581.04552,
+        "image": "outputs/maha_1996.png"
+    },
+    {
+        "season": "maha",
+        "year": 1997,
+        "rice_area": 5429.34,
+        "rice_percent": 0.0827517146776406,
+        "goverment_rice_area_data": 5683.81487,
+        "image": "outputs/maha_1997.png"
+    },
+    {
+        "season": "maha",
+        "year": 1998,
+        "rice_area": 5361.1812,
+        "rice_percent": 0.0817128669410151,
+        "goverment_rice_area_data": 5426.83926,
+        "image": "outputs/maha_1998.png"
+    },
+    {
+        "season": "maha",
+        "year": 1999,
+        "rice_area": 5487.7626,
+        "rice_percent": 0.08364216735253772,
+        "goverment_rice_area_data": 5376.25351,
+        "image": "outputs/maha_1999.png"
+    },
+    {
+        "season": "maha",
+        "year": 2000,
+        "rice_area": 5410.7568,
+        "rice_percent": 0.08246847736625515,
+        "goverment_rice_area_data": 4748.99021,
+        "image": "outputs/maha_2000.png"
+    },
+    {
+        "season": "maha",
+        "year": 2001,
+        "rice_area": 5491.5984,
+        "rice_percent": 0.08370063100137173,
+        "goverment_rice_area_data": 5044.41099,
+        "image": "outputs/maha_2001.png"
+    },
+    {
+        "season": "maha",
+        "year": 2002,
+        "rice_area": 5399.3376,
+        "rice_percent": 0.08229443072702332,
+        "goverment_rice_area_data": 5807.2441,
+        "image": "outputs/maha_2002.png"
+    },
+    {
+        "season": "maha",
+        "year": 2003,
+        "rice_area": 5464.1529,
+        "rice_percent": 0.0832823182441701,
+        "goverment_rice_area_data": 4949.30978,
+        "image": "outputs/maha_2003.png"
+    },
+    {
+        "season": "maha",
+        "year": 2004,
+        "rice_area": 5695.704,
+        "rice_percent": 0.08681152263374485,
+        "goverment_rice_area_data": 5752.61149,
+        "image": "outputs/maha_2004.png"
+    },
+    {
+        "season": "maha",
+        "year": 2005,
+        "rice_area": 7675.8984,
+        "rice_percent": 0.1169928120713306,
+        "goverment_rice_area_data": 5886.15787,
+        "image": "outputs/maha_2005.png"
+    },
+    {
+        "season": "maha",
+        "year": 2006,
+        "rice_area": 7362.045,
+        "rice_percent": 0.11220919067215364,
+        "goverment_rice_area_data": 5186.05109,
+        "image": "outputs/maha_2006.png"
+    },
+    {
+        "season": "maha",
+        "year": 2007,
+        "rice_area": 13022.7381,
+        "rice_percent": 0.19848709190672154,
+        "goverment_rice_area_data": 5748.56463,
+        "image": "outputs/maha_2007.png"
+    },
+    {
+        "season": "maha",
+        "year": 2008,
+        "rice_area": 8840.8431,
+        "rice_percent": 0.1347484087791495,
+        "goverment_rice_area_data": 6185.62551,
+        "image": "outputs/maha_2008.png"
+    },
+    {
+        "season": "maha",
+        "year": 2009,
+        "rice_area": 9376.7697,
+        "rice_percent": 0.14291677640603564,
+        "goverment_rice_area_data": 6446.64798,
+        "image": "outputs/maha_2009.png"
+    },
+    {
+        "season": "maha",
+        "year": 2010,
+        "rice_area": 11426.8149,
+        "rice_percent": 0.17416270233196157,
+        "goverment_rice_area_data": 6717.7876,
+        "image": "outputs/maha_2010.png"
+    },
+    {
+        "season": "maha",
+        "year": 2011,
+        "rice_area": 8261.8848,
+        "rice_percent": 0.12592417009602194,
+        "goverment_rice_area_data": 6934.29461,
+        "image": "outputs/maha_2011.png"
+    },
+    {
+        "season": "maha",
+        "year": 2012,
+        "rice_area": 8338.8357,
+        "rice_percent": 0.12709702331961592,
+        "goverment_rice_area_data": 7608.0968,
+        "image": "outputs/maha_2012.png"
+    },
+    {
+        "season": "maha",
+        "year": 2013,
+        "rice_area": 7375.9257,
+        "rice_percent": 0.11242075445816187,
+        "goverment_rice_area_data": 6155.27406,
+        "image": "outputs/maha_2013.png"
+    },
+    {
+        "season": "maha",
+        "year": 2014,
+        "rice_area": 6998.0337,
+        "rice_percent": 0.10666108367626886,
+        "goverment_rice_area_data": 7537.27675,
+        "image": "outputs/maha_2014.png"
+    },
+    {
+        "season": "maha",
+        "year": 2015,
+        "rice_area": 6951.6378,
+        "rice_percent": 0.10595393689986282,
+        "goverment_rice_area_data": 7492.76129,
+        "image": "outputs/maha_2015.png"
+    },
+    {
+        "season": "maha",
+        "year": 2016,
+        "rice_area": 6847.0218,
+        "rice_percent": 0.10435942386831275,
+        "goverment_rice_area_data": 4627.58441,
+        "image": "outputs/maha_2016.png"
+    },
+    {
+        "season": "maha",
+        "year": 2017,
+        "rice_area": 7051.3407,
+        "rice_percent": 0.10747356652949246,
+        "goverment_rice_area_data": 6436.53083,
+        "image": "outputs/maha_2017.png"
+    },
+    {
+        "season": "maha",
+        "year": 2018,
+        "rice_area": 7047.5175,
+        "rice_percent": 0.10741529492455418,
+        "goverment_rice_area_data": 7359.21491,
+        "image": "outputs/maha_2018.png"
+    },
+    {
+        "season": "maha",
+        "year": 2019,
+        "rice_area": 7519.7484,
+        "rice_percent": 0.11461283950617283,
+        "goverment_rice_area_data": 7460.38641,
+        "image": "outputs/maha_2019.png"
+    },
+    {
+        "season": "maha",
+        "year": 2020,
+        "rice_area": 7813.5948,
+        "rice_percent": 0.11909152263374485,
+        "goverment_rice_area_data": 7662.72941,
+        "image": "outputs/maha_2020.png"
+    },
+    {
+        "season": "maha",
+        "year": 2021,
+        "rice_area": 7735.1859,
+        "rice_percent": 0.11789644718792866,
+        "goverment_rice_area_data": 7709.2683,
+        "image": "outputs/maha_2021.png"
+    },
+    {
+        "season": "maha",
+        "year": 2022,
+        "rice_area": 7765.0911,
+        "rice_percent": 0.11835224965706446,
+        "goverment_rice_area_data": 8101.81372,
+        "image": "outputs/maha_2022.png"
+    },
+    {
+        "season": "maha",
+        "year": 2023,
+        "rice_area": 7752.4929,
+        "rice_percent": 0.11816023319615912,
+        "goverment_rice_area_data": 7958.15019,
+        "image": "outputs/maha_2023.png"
+    }
+]

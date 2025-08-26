@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Rice Map Results Srilanka</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                text-align: center;
+            }
+
+            select {
+                margin: 6px;
+                padding: 4px 6px;
+                font-size: 14px;
+                cursor: pointer;
+            }
+
+            img {
+                margin-top: 10px;
+                max-width: 80%;
+                height: auto;
+                border: 1px solid #ccc;
+            }
+
+            #info {
+                margin-top: 15px;
+                font-size: 16px;
+            }
+
+            .main {
+                display: grid;
+                width: 100%;
+                grid-template-columns: 50% 50%;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="main">
+            <div class="left">
+                <h1>Paddy Cultivation Analysis Dashboard – Sri Lanka</h1>
+
+                <label for="seasonSelect">Season:</label>
+                <select id="seasonSelect">
+                    <option value="yala">Yala</option>
+                    <option value="maha">Maha</option>
+                </select>
+
+                <label for="yearSelect">Year:</label>
+                <select id="yearSelect"></select>
+
+                <div id="info"></div>
+                <img id="resultImage" src="" alt="Select season and year to view result">
+
+                <script>
+                    let data = [];
+
+                    // Load JSON file
+                    fetch('outputs-1/results.json')
+                        .then(response => response.json())
+                        .then(jsonData => {
+                            data = jsonData;
+
+                            const seasonSelect = document.getElementById('seasonSelect');
+                            const yearSelect = document.getElementById('yearSelect');
+
+                            function updateYears() {
+                                const selectedSeason = seasonSelect.value;
+                                const years = data
+                                    .filter(item => item.season === selectedSeason)
+                                    .map(item => item.year)
+                                    .sort((a, b) => a - b);
+
+                                yearSelect.innerHTML = "";
+                                years.forEach(year => {
+                                    const option = document.createElement('option');
+                                    option.value = year;
+                                    option.textContent = year;
+                                    yearSelect.appendChild(option);
+                                });
+
+                                // Automatically show the first year
+                                if (years.length > 0) {
+                                    showSelectedImage();
+                                }
+                            }
+
+                            function showSelectedImage() {
+                                const season = seasonSelect.value;
+                                const year = parseInt(yearSelect.value);
+
+                                const item = data.find(d => d.season === season && d.year === year);
+                                if (item) {
+                                    document.getElementById('resultImage').src = item.image;
+                                    document.getElementById('info').innerHTML = `
+                            <h3>${season.charAt(0).toUpperCase() + season.slice(1)} ${year}</h3>
+                            <p><b>Paddy Area By the Model </b> ${item.rice_area.toFixed(2)} km²</p>
+                            <p><b>Paddy Area In Goverment Documents:</b> ${item.goverment_rice_area_data.toFixed(5)} km²</p>
+                            <p><b>Paddy Coverage (%):</b> ${item.rice_percent.toFixed(4) * 100}%</p>
+                        `;
+                                }
+                            }
+
+                            // Event listeners
+                            seasonSelect.addEventListener('change', updateYears);
+                            yearSelect.addEventListener('change', showSelectedImage);
+
+                            // Initialize year dropdown
+                            updateYears();
+                        })
+                        .catch(err => console.error('Error loading JSON:', err));
+                </script>
+            </div>
+            <div class="right">
+                <canvas id="yalaChart" width="400" height="200"></canvas>
+                <canvas id="mahaChart" width="400" height="200"></canvas>
+            </div>
+        </div>
+
+
+    </body>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+        let data1 = [];
+        let yalaChart, mahaChart;
+
+        // Load JSON file
+        fetch('outputs-1/results.json')
+            .then(response => response.json())
+            .then(jsonData => {
+                data1 = jsonData;
+
+                const seasonSelect = document.getElementById('seasonSelect');
+                const yearSelect = document.getElementById('yearSelect');
+
+                function updateYears() {
+                    const selectedSeason = seasonSelect.value;
+                    const years = data1
+                        .filter(item => item.season === selectedSeason)
+                        .map(item => item.year)
+                        .sort((a, b) => a - b);
+
+                    yearSelect.innerHTML = "";
+                    years.forEach(year => {
+                        const option = document.createElement('option');
+                        option.value = year;
+                        option.textContent = year;
+                        yearSelect.appendChild(option);
+                    });
+
+                    if (years.length > 0) {
+                        showSelectedImage();
+                    }
+                }
+
+                function showSelectedImage() {
+                    const season = seasonSelect.value;
+                    const year = parseInt(yearSelect.value);
+
+                    const item = data1.find(d => d.season === season && d.year === year);
+                    if (item) {
+                        document.getElementById('resultImage').src = item.image;
+                        document.getElementById('info').innerHTML = `
+                    <h3>${season.charAt(0).toUpperCase() + season.slice(1)} ${year}</h3>
+                    <p><b>Paddy Area By the Model:</b> ${item.rice_area.toFixed(2)} km²</p>
+                    <p><b>Paddy Area In Government Documents:</b> ${item.goverment_rice_area_data.toFixed(5)} km²</p>
+                    <p><b>Paddy Coverage (%):</b> ${(item.rice_percent * 100).toFixed(2)}%</p>
+                `;
+                    }
+                }
+
+                function createCharts() {
+                    const yalaData = data1.filter(d => d.season === "yala").sort((a, b) => a.year - b.year);
+                    const mahaData = data1.filter(d => d.season === "maha").sort((a, b) => a.year - b.year);
+
+                    const yalaYears = yalaData.map(d => d.year);
+                    const mahaYears = mahaData.map(d => d.year);
+
+                    const yalaModel = yalaData.map(d => d.rice_area);
+                    const yalaGov = yalaData.map(d => d.goverment_rice_area_data);
+
+                    const mahaModel = mahaData.map(d => d.rice_area);
+                    const mahaGov = mahaData.map(d => d.goverment_rice_area_data);
+
+                    // Yala chart
+                    const ctxYala = document.getElementById('yalaChart').getContext('2d');
+                    yalaChart = new Chart(ctxYala, {
+                        type: 'line',
+                        data: {
+                            labels: yalaYears,
+                            datasets: [
+                                {
+                                    label: 'Model Area (km²)',
+                                    data: yalaModel,
+                                    borderColor: 'blue',
+                                    fill: false
+                                },
+                                {
+                                    label: 'Government Area (km²)',
+                                    data: yalaGov,
+                                    borderColor: 'green',
+                                    fill: false
+                                }
+                            ]
+                        },
+                        options: {
+                            responsive: true,
+                            plugins: { title: { display: true, text: 'Yala Season Paddy Area' } }
+                        }
+                    });
+
+                    // Maha chart
+                    const ctxMaha = document.getElementById('mahaChart').getContext('2d');
+                    mahaChart = new Chart(ctxMaha, {
+                        type: 'line',
+                        data: {
+                            labels: mahaYears,
+                            datasets: [
+                                {
+                                    label: 'Model Area (km²)',
+                                    data: mahaModel,
+                                    borderColor: 'red',
+                                    fill: false
+                                },
+                                {
+                                    label: 'Government Area (km²)',
+                                    data: mahaGov,
+                                    borderColor: 'orange',
+                                    fill: false
+                                }
+                            ]
+                        },
+                        options: {
+                            responsive: true,
+                            plugins: { title: { display: true, text: 'Maha Season Paddy Area' } }
+                        }
+                    });
+                }
+
+                // Event listeners
+                seasonSelect.addEventListener('change', updateYears);
+                yearSelect.addEventListener('change', showSelectedImage);
+
+                // Initialize year dropdown and charts
+                updateYears();
+                createCharts();
+            })
+            .catch(err => console.error('Error loading JSON:', err));
+    </script>
+
+</html>
